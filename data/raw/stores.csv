@@ -1,0 +1,21 @@
+store_id,store_name,district,region,store_type,opened_date,is_active,floor_area_sqm,staff_count
+S01,Nguyen Hue Flagship,District 1,Central,flagship,2020-03-15,1,800,15
+S02,Le Van Sy,District 3,Central,standard,2020-08-01,1,120,25
+S03,Phan Xich Long,Phu Nhuan,Central,standard,2021-01-10,1,180,22
+S04,Vincom Dong Khoi,District 1,Central,mall,2021-04-20,1,180,14
+S05,Aeon Tan Phu,Tan Phu,West,mall,2021-06-05,1,800,42
+S06,Nguyen Thi Minh Khai,District 3,Central,standard,2021-09-12,1,120,45
+S07,Emart Go Vap,Go Vap,North,mall,2022-02-14,1,350,10
+S08,Binh Thanh Market,Binh Thanh,North,standard,2022-05-01,1,120,13
+S09,Thu Duc City,Thu Duc,East,standard,2022-07-20,1,180,22
+S10,Vincom Thu Duc,Thu Duc,East,mall,2022-10-01,1,500,9
+S11,Binh Duong New City,Binh Duong,North,standard,2023-01-08,1,500,20
+S12,Tan Binh Airport Rd,Tan Binh,West,standard,2023-03-15,1,800,42
+S13,District 7 SC Vivo,District 7,South,mall,2023-06-01,1,350,22
+S14,Nha Be Township,Nha Be,South,standard,2023-09-20,1,350,45
+S15,Binh Chanh Hub,Binh Chanh,South,standard,2024-01-15,1,250,8
+S16,Long An Express,Long An,West,express,2024-04-01,1,1200,18
+S17,Cu Chi Industrial,Cu Chi,North,express,2024-06-10,1,800,35
+S18,Hoc Mon Market,Hoc Mon,North,standard,2024-08-01,1,250,25
+S19,District 8 Bridge,District 8,South,standard,2024-10-15,1,180,21
+S20,Can Gio Coastal,Can Gio,South,express,2025-01-01,1,1200,29

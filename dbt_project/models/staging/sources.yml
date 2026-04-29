@@ -1,0 +1,59 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Raw CSV files loaded into the analytical store (DuckDB / Postgres)"
+    tables:
+      - name: orders
+        description: "One row per customer order"
+        columns:
+          - name: order_id
+            tests: [unique, not_null]
+          - name: customer_id
+            tests: [not_null]
+          - name: store_id
+            tests: [not_null]
+          - name: status
+            tests:
+              - accepted_values:
+                  values: ['completed', 'returned', 'cancelled']
+
+      - name: order_items
+        description: "Line items for each order"
+        columns:
+          - name: item_id
+            tests: [unique, not_null]
+          - name: order_id
+            tests: [not_null]
+          - name: quantity
+            tests:
+              - not_null
+              - dbt_utils.expression_is_true:
+                  expression: ">= 1"
+
+      - name: customers
+        columns:
+          - name: customer_id
+            tests: [unique, not_null]
+          - name: segment
+            tests:
+              - accepted_values:
+                  values: ['Gold', 'Silver', 'Bronze', 'New']
+
+      - name: products
+        columns:
+          - name: product_id
+            tests: [unique, not_null]
+
+      - name: stores
+        columns:
+          - name: store_id
+            tests: [unique, not_null]
+
+      - name: promotions
+        columns:
+          - name: promo_id
+            tests: [unique, not_null]
+
+      - name: inventory_snapshot
+        description: "Daily stock snapshot per store × product"

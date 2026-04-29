@@ -1,0 +1,77 @@
+product_id,product_name,category,base_price_vnd,cost_price_vnd,margin_pct,unit,shelf_life_days,is_active,min_stock_level,reorder_point
+P0001,Aqua Mineral Water 500ml,Beverages,12000,4500,62.5,unit,90,1,31,147
+P0002,Aqua Mineral Water 1.5L,Beverages,18000,7000,61.1,unit,90,1,65,138
+P0003,Coca-Cola 330ml Can,Beverages,15000,6500,56.7,unit,365,1,25,167
+P0004,Pepsi 330ml Can,Beverages,15000,6400,57.3,unit,90,1,68,70
+P0005,7UP 330ml Can,Beverages,15000,6400,57.3,unit,365,1,100,142
+P0006,Sting Energy 330ml,Beverages,18000,8000,55.6,unit,180,1,28,61
+P0007,Mirinda Orange 1.5L,Beverages,25000,10000,60.0,unit,180,1,57,70
+P0008,Lipton Ice Tea 450ml,Beverages,14000,5500,60.7,unit,180,1,32,147
+P0009,Trà Xanh Không Độ 500ml,Beverages,14000,5800,58.6,unit,365,1,78,143
+P0010,Nước Tăng Lực Number 1 330ml,Beverages,13000,5200,60.0,unit,180,1,67,140
+P0011,Sữa Tươi TH True Milk 1L,Beverages,38000,22000,42.1,unit,180,1,54,68
+P0012,Vinamilk Sữa Tươi 900ml,Beverages,35000,20000,42.9,unit,180,1,88,112
+P0013,Yakult 65ml x5,Beverages,35000,18000,48.6,unit,180,1,79,147
+P0014,Hà Nội Beer 330ml,Beverages,16000,7000,56.2,unit,365,1,91,106
+P0015,Tiger Beer 330ml Can,Beverages,25000,11000,56.0,unit,365,1,27,108
+P0016,Heineken 330ml Can,Beverages,28000,13000,53.6,unit,90,1,60,152
+P0017,Sabeco 333 330ml Can,Beverages,16000,7200,55.0,unit,365,1,28,104
+P0018,Nestlé Milo 110g Can,Beverages,22000,9500,56.8,unit,365,1,47,177
+P0019,Ovaltine 160g Can,Beverages,20000,8500,57.5,unit,730,1,78,86
+P0020,Lays Original 57g,Snacks & Confectionery,22000,9000,59.1,unit,365,1,37,113
+P0021,Pringles Sour Cream 165g,Snacks & Confectionery,75000,35000,53.3,unit,365,1,94,159
+P0022,Oreo Original 137g,Snacks & Confectionery,35000,15000,57.1,unit,730,1,66,106
+P0023,Kinh Đô Bánh Quy 200g,Snacks & Confectionery,28000,11000,60.7,unit,180,1,85,176
+P0024,Cosy Marie 200g,Snacks & Confectionery,25000,10000,60.0,unit,90,1,26,78
+P0025,Oishi Pillows Chocolate 150g,Snacks & Confectionery,22000,9500,56.8,unit,180,1,100,90
+P0026,AFC Biscuit 100g,Snacks & Confectionery,15000,5800,61.3,unit,730,1,96,66
+P0027,Kẹo Dừa Bến Tre 200g,Snacks & Confectionery,45000,20000,55.6,unit,730,1,68,169
+P0028,Chupa Chups Lollipop x6,Snacks & Confectionery,30000,12000,60.0,unit,365,1,90,52
+P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,15000,5500,63.3,unit,90,1,88,118
+P0030,KitKat 4-finger 41.5g,Snacks & Confectionery,25000,9800,60.8,unit,365,1,34,125
+P0031,Snickers 52g,Snacks & Confectionery,28000,12000,57.1,unit,730,1,40,166
+P0032,Bounty 57g,Snacks & Confectionery,25000,10500,58.0,unit,90,1,53,178
+P0033,Pocky Chocolate 47g,Snacks & Confectionery,28000,11500,58.9,unit,180,1,84,77
+P0034,Bánh Trung Thu Kinh Đô 150g,Snacks & Confectionery,55000,28000,49.1,unit,365,1,84,100
+P0035,Lifebuoy Hand Wash 250ml,Personal Care,45000,20000,55.6,unit,180,1,67,91
+P0036,Dove Body Wash 500ml,Personal Care,95000,48000,49.5,unit,90,1,96,132
+P0037,Head & Shoulders 315ml,Personal Care,85000,40000,52.9,unit,730,1,22,78
+P0038,Pantene Shampoo 480ml,Personal Care,95000,45000,52.6,unit,365,1,59,111
+P0039,Sunsilk Shampoo 450ml,Personal Care,85000,38000,55.3,unit,90,1,50,195
+P0040,Colgate Total 175g,Personal Care,45000,19000,57.8,unit,90,1,30,174
+P0041,Close Up Toothpaste 230g,Personal Care,38000,16000,57.9,unit,90,1,88,82
+P0042,Oral-B Toothbrush Soft,Personal Care,35000,14000,60.0,unit,180,1,80,190
+P0043,P/S Charcoal Toothpaste 180g,Personal Care,35000,14500,58.6,unit,180,1,53,185
+P0044,Nivea Men Face Wash 100ml,Personal Care,65000,30000,53.8,unit,730,1,47,188
+P0045,Hazeline Whitening Cream 50g,Personal Care,55000,22000,60.0,unit,180,1,59,152
+P0046,Vaseline Intensive Care 200ml,Personal Care,75000,33000,56.0,unit,365,1,76,182
+P0047,Comfort Fabric Softener 1.8L,Personal Care,85000,38000,55.3,unit,730,1,35,113
+P0048,Omo Matic Detergent 3kg,Personal Care,175000,85000,51.4,unit,180,1,28,136
+P0049,Sunlight Dishwash 750ml,Personal Care,45000,19000,57.8,unit,90,1,95,191
+P0050,Vim Cleaning Spray 500ml,Personal Care,42000,18000,57.1,unit,180,1,95,106
+P0051,Maggi Seasoning Sauce 500ml,Household & Grocery,28000,12000,57.1,unit,90,1,29,65
+P0052,Knorr Chicken Broth Powder 1kg,Household & Grocery,68000,32000,52.9,unit,180,1,28,58
+P0053,Chin-su Fish Sauce 500ml,Household & Grocery,32000,14000,56.2,unit,365,1,29,181
+P0054,Masan Fish Sauce 1L,Household & Grocery,38000,17000,55.3,unit,180,1,55,174
+P0055,Nestlé Magi Noodles x5,Household & Grocery,25000,9500,62.0,unit,180,1,89,83
+P0056,Hảo Hảo Instant Noodle x5,Household & Grocery,22000,8500,61.4,unit,730,1,51,171
+P0057,Acecook Phở Bò Instant,Household & Grocery,15000,5800,61.3,unit,730,1,44,74
+P0058,Uncle Ben's Rice 2kg,Household & Grocery,85000,42000,50.6,unit,90,1,75,140
+P0059,ST25 Premium Rice 5kg,Household & Grocery,175000,95000,45.7,unit,730,1,72,169
+P0060,Sunflower Oil Cái Lân 2L,Household & Grocery,85000,42000,50.6,unit,90,1,32,65
+P0061,Neptune Cooking Oil 1L,Household & Grocery,48000,22000,54.2,unit,730,1,63,77
+P0062,Masan Sugar 1kg,Household & Grocery,22000,9000,59.1,unit,180,1,44,98
+P0063,Vĩnh Hảo Salt 1kg,Household & Grocery,12000,4200,65.0,unit,730,1,37,158
+P0064,Vinacafé 3-in-1 20pk,Household & Grocery,42000,18500,56.0,unit,180,1,55,168
+P0065,Nescafé Gold 200g,Household & Grocery,135000,65000,51.9,unit,180,1,29,163
+P0066,Trung Nguyên G7 3-in-1 18pk,Household & Grocery,48000,22000,54.2,unit,90,1,26,188
+P0067,Yogurt Vinamilk 100g,Fresh & Chilled,12000,5200,56.7,unit,90,1,31,110
+P0068,Phô Mai Con Bò Cười 8pcs,Fresh & Chilled,48000,22000,54.2,unit,180,1,72,174
+P0069,Trứng Gà Sạch Ba Huân 10pcs,Fresh & Chilled,45000,28000,37.8,unit,730,1,47,152
+P0070,Xúc Xích Đức Việt 500g,Fresh & Chilled,85000,48000,43.5,unit,90,1,41,147
+P0071,Ba Chỉ Heo Fresh 500g,Fresh & Chilled,105000,72000,31.4,unit,90,1,69,117
+P0072,Cá Phi Lê Đông Lạnh 500g,Fresh & Chilled,95000,60000,36.8,unit,730,1,56,158
+P0073,Tôm Sú Đông Lạnh 500g,Fresh & Chilled,155000,105000,32.3,unit,730,1,39,98
+P0074,Rau Muống Hữu Cơ 300g,Fresh & Chilled,18000,10000,44.4,unit,365,1,47,64
+P0075,Cà Chua Cherry 250g,Fresh & Chilled,28000,15000,46.4,unit,90,1,60,64
+P0076,Bơ 034 1kg,Fresh & Chilled,65000,42000,35.4,unit,90,1,94,172

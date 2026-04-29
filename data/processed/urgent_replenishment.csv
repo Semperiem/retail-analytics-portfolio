@@ -1,0 +1,182 @@
+snapshot_date,store_id,product_id,product_name,category,on_hand_units,on_order_units,days_cover,reorder_point,min_stock_level,is_below_reorder,is_out_of_stock,cost_price_vnd,stock_value_vnd,daily_units,store_name,region,district,computed_days_cover,stock_status
+2026-04-01,S06,P0059,ST25 Premium Rice 5kg,Household & Grocery,59,197,9.8,169,72,1,0,95000,5605000,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S06,P0071,Ba Chỉ Heo Fresh 500g,Fresh & Chilled,67,38,3.5,117,69,1,0,72000,4824000,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S15,P0059,ST25 Premium Rice 5kg,Household & Grocery,50,6,2.2,169,72,1,0,95000,4750000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S19,P0071,Ba Chỉ Heo Fresh 500g,Fresh & Chilled,57,70,3.8,117,69,1,0,72000,4104000,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S16,P0071,Ba Chỉ Heo Fresh 500g,Fresh & Chilled,41,190,1.5,117,69,1,0,72000,2952000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S15,P0073,Tôm Sú Đông Lạnh 500g,Fresh & Chilled,25,174,2.8,98,39,1,0,105000,2625000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S20,P0036,Dove Body Wash 500ml,Personal Care,54,3,2.2,132,96,1,0,48000,2592000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S03,P0021,Pringles Sour Cream 165g,Snacks & Confectionery,66,130,5.1,159,94,1,0,35000,2310000,0.0,Phan Xich Long,Central,Phu Nhuan,,Critical Low
+2026-04-01,S20,P0059,ST25 Premium Rice 5kg,Household & Grocery,23,34,2.9,169,72,1,0,95000,2185000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S20,P0038,Pantene Shampoo 480ml,Personal Care,45,53,1.7,111,59,1,0,45000,2025000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S20,P0073,Tôm Sú Đông Lạnh 500g,Fresh & Chilled,19,59,0.8,98,39,1,0,105000,1995000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S11,P0072,Cá Phi Lê Đông Lạnh 500g,Fresh & Chilled,33,167,2.1,158,56,1,0,60000,1980000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S04,P0038,Pantene Shampoo 480ml,Personal Care,43,109,4.8,111,59,1,0,45000,1935000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S15,P0036,Dove Body Wash 500ml,Personal Care,38,18,3.2,132,96,1,0,48000,1824000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S15,P0021,Pringles Sour Cream 165g,Snacks & Confectionery,52,76,3.7,159,94,1,0,35000,1820000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S14,P0049,Sunlight Dishwash 750ml,Personal Care,90,191,15.0,191,95,1,0,19000,1710000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S12,P0046,Vaseline Intensive Care 200ml,Personal Care,50,113,5.6,182,76,1,0,33000,1650000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S07,P0046,Vaseline Intensive Care 200ml,Personal Care,49,180,1.8,182,76,1,0,33000,1617000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S17,P0021,Pringles Sour Cream 165g,Snacks & Confectionery,46,40,1.7,159,94,1,0,35000,1610000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S02,P0046,Vaseline Intensive Care 200ml,Personal Care,47,61,2.4,182,76,1,0,33000,1551000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S18,P0048,Omo Matic Detergent 3kg,Personal Care,18,173,1.5,136,28,1,0,85000,1530000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S06,P0049,Sunlight Dishwash 750ml,Personal Care,79,101,2.6,191,95,1,0,19000,1501000,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S15,P0050,Vim Cleaning Spray 500ml,Personal Care,81,78,6.8,106,95,1,0,18000,1458000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S07,P0061,Neptune Cooking Oil 1L,Household & Grocery,61,165,3.8,77,63,1,0,22000,1342000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S05,P0027,Kẹo Dừa Bến Tre 200g,Snacks & Confectionery,66,101,2.2,169,68,1,0,20000,1320000,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S07,P0068,Phô Mai Con Bò Cười 8pcs,Fresh & Chilled,60,7,2.5,174,72,1,0,22000,1320000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S09,P0038,Pantene Shampoo 480ml,Personal Care,29,156,1.4,111,59,1,0,45000,1305000,0.0,Thu Duc City,East,Thu Duc,,Critical Low
+2026-04-01,S04,P0069,Trứng Gà Sạch Ba Huân 10pcs,Fresh & Chilled,45,64,2.6,152,47,1,0,28000,1260000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S10,P0034,Bánh Trung Thu Kinh Đô 150g,Snacks & Confectionery,44,120,6.3,100,84,1,0,28000,1232000,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S17,P0034,Bánh Trung Thu Kinh Đô 150g,Snacks & Confectionery,44,200,5.5,100,84,1,0,28000,1232000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S12,P0073,Tôm Sú Đông Lạnh 500g,Fresh & Chilled,11,46,1.8,98,39,1,0,105000,1155000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S18,P0013,Yakult 65ml x5,Beverages,62,119,2.3,147,79,1,0,18000,1116000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S12,P0039,Sunsilk Shampoo 450ml,Personal Care,29,164,1.7,195,50,1,0,38000,1102000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S02,P0068,Phô Mai Con Bò Cười 8pcs,Fresh & Chilled,49,103,3.8,174,72,1,0,22000,1078000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S14,P0013,Yakult 65ml x5,Beverages,59,160,4.9,147,79,1,0,18000,1062000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S14,P0036,Dove Body Wash 500ml,Personal Care,22,200,2.4,132,96,1,0,48000,1056000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S15,P0027,Kẹo Dừa Bến Tre 200g,Snacks & Confectionery,52,38,2.3,169,68,1,0,20000,1040000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S11,P0070,Xúc Xích Đức Việt 500g,Fresh & Chilled,21,67,2.3,147,41,1,0,48000,1008000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S11,P0028,Chupa Chups Lollipop x6,Snacks & Confectionery,82,0,3.9,52,90,0,0,12000,984000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S04,P0035,Lifebuoy Hand Wash 250ml,Personal Care,49,53,3.1,91,67,1,0,20000,980000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S08,P0013,Yakult 65ml x5,Beverages,54,176,3.6,147,79,1,0,18000,972000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S07,P0022,Oreo Original 137g,Snacks & Confectionery,62,143,2.7,106,66,1,0,15000,930000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S18,P0023,Kinh Đô Bánh Quy 200g,Snacks & Confectionery,83,192,3.5,176,85,1,0,11000,913000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S01,P0039,Sunsilk Shampoo 450ml,Personal Care,24,7,1.1,195,50,1,0,38000,912000,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S02,P0070,Xúc Xích Đức Việt 500g,Fresh & Chilled,19,50,0.9,147,41,1,0,48000,912000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S16,P0069,Trứng Gà Sạch Ba Huân 10pcs,Fresh & Chilled,32,57,1.3,152,47,1,0,28000,896000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S18,P0034,Bánh Trung Thu Kinh Đô 150g,Snacks & Confectionery,32,58,3.6,100,84,1,0,28000,896000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S17,P0023,Kinh Đô Bánh Quy 200g,Snacks & Confectionery,79,76,3.2,176,85,1,0,11000,869000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S03,P0041,Close Up Toothpaste 230g,Personal Care,54,107,6.0,82,88,1,0,16000,864000,0.0,Phan Xich Long,Central,Phu Nhuan,,Critical Low
+2026-04-01,S07,P0033,Pocky Chocolate 47g,Snacks & Confectionery,75,148,5.4,77,84,1,0,11500,862500,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S20,P0035,Lifebuoy Hand Wash 250ml,Personal Care,43,195,3.3,91,67,1,0,20000,860000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S08,P0061,Neptune Cooking Oil 1L,Household & Grocery,39,183,1.7,77,63,1,0,22000,858000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S15,P0054,Masan Fish Sauce 1L,Household & Grocery,50,189,1.9,174,55,1,0,17000,850000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S13,P0021,Pringles Sour Cream 165g,Snacks & Confectionery,24,92,3.4,159,94,1,0,35000,840000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S14,P0028,Chupa Chups Lollipop x6,Snacks & Confectionery,67,0,4.2,52,90,0,0,12000,804000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S04,P0023,Kinh Đô Bánh Quy 200g,Snacks & Confectionery,73,184,2.7,176,85,1,0,11000,803000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S08,P0049,Sunlight Dishwash 750ml,Personal Care,42,86,1.6,191,95,1,0,19000,798000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S03,P0049,Sunlight Dishwash 750ml,Personal Care,40,69,2.2,191,95,1,0,19000,760000,0.0,Phan Xich Long,Central,Phu Nhuan,,Critical Low
+2026-04-01,S07,P0039,Sunsilk Shampoo 450ml,Personal Care,20,139,3.3,195,50,1,0,38000,760000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S17,P0025,Oishi Pillows Chocolate 150g,Snacks & Confectionery,80,82,8.0,90,100,1,0,9500,760000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S19,P0050,Vim Cleaning Spray 500ml,Personal Care,42,60,2.2,106,95,1,0,18000,756000,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S10,P0054,Masan Fish Sauce 1L,Household & Grocery,44,174,4.0,174,55,1,0,17000,748000,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S04,P0025,Oishi Pillows Chocolate 150g,Snacks & Confectionery,78,19,3.4,90,100,1,0,9500,741000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S05,P0012,Vinamilk Sữa Tươi 900ml,Beverages,37,7,1.5,112,88,1,0,20000,740000,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S06,P0025,Oishi Pillows Chocolate 150g,Snacks & Confectionery,77,178,3.3,90,100,1,0,9500,731500,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S05,P0054,Masan Fish Sauce 1L,Household & Grocery,42,160,4.2,174,55,1,0,17000,714000,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S13,P0054,Masan Fish Sauce 1L,Household & Grocery,42,73,2.8,174,55,1,0,17000,714000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S19,P0055,Nestlé Magi Noodles x5,Household & Grocery,75,183,10.7,83,89,1,0,9500,712500,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S12,P0047,Comfort Fabric Softener 1.8L,Personal Care,18,80,3.0,113,35,1,0,38000,684000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S17,P0042,Oral-B Toothbrush Soft,Personal Care,48,81,1.8,190,80,1,0,14000,672000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S16,P0027,Kẹo Dừa Bến Tre 200g,Snacks & Confectionery,33,40,1.2,169,68,1,0,20000,660000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S11,P0042,Oral-B Toothbrush Soft,Personal Care,47,158,2.5,190,80,1,0,14000,658000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S17,P0049,Sunlight Dishwash 750ml,Personal Care,34,30,3.4,191,95,1,0,19000,646000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S05,P0019,Ovaltine 160g Can,Beverages,75,15,9.4,86,78,1,0,8500,637500,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S04,P0052,Knorr Chicken Broth Powder 1kg,Household & Grocery,19,96,1.7,58,28,1,0,32000,608000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S07,P0042,Oral-B Toothbrush Soft,Personal Care,43,168,2.5,190,80,1,0,14000,602000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S15,P0061,Neptune Cooking Oil 1L,Household & Grocery,27,168,3.9,77,63,1,0,22000,594000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S08,P0035,Lifebuoy Hand Wash 250ml,Personal Care,29,68,1.3,91,67,1,0,20000,580000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S10,P0071,Ba Chỉ Heo Fresh 500g,Fresh & Chilled,8,136,0.3,117,69,1,0,72000,576000,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S14,P0033,Pocky Chocolate 47g,Snacks & Confectionery,50,199,2.8,77,84,1,0,11500,575000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S16,P0033,Pocky Chocolate 47g,Snacks & Confectionery,50,199,7.1,77,84,1,0,11500,575000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S01,P0064,Vinacafé 3-in-1 20pk,Household & Grocery,31,177,1.7,168,55,1,0,18500,573500,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S17,P0039,Sunsilk Shampoo 450ml,Personal Care,15,156,0.5,195,50,1,0,38000,570000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S19,P0014,Hà Nội Beer 330ml,Beverages,80,134,3.1,106,91,1,0,7000,560000,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S05,P0005,7UP 330ml Can,Beverages,87,100,4.3,142,100,1,0,6400,556800,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S15,P0040,Colgate Total 175g,Personal Care,29,150,2.6,174,30,1,0,19000,551000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S19,P0066,Trung Nguyên G7 3-in-1 18pk,Household & Grocery,25,27,0.9,188,26,1,0,22000,550000,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S08,P0014,Hà Nội Beer 330ml,Beverages,77,102,2.9,106,91,1,0,7000,539000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S12,P0014,Hà Nội Beer 330ml,Beverages,74,17,14.8,106,91,1,0,7000,518000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S08,P0041,Close Up Toothpaste 230g,Personal Care,32,30,1.6,82,88,1,0,16000,512000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S13,P0055,Nestlé Magi Noodles x5,Household & Grocery,52,6,2.0,83,89,1,0,9500,494000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S10,P0032,Bounty 57g,Snacks & Confectionery,47,98,2.5,178,53,1,0,10500,493500,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S14,P0054,Masan Fish Sauce 1L,Household & Grocery,29,189,4.8,174,55,1,0,17000,493000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S15,P0005,7UP 330ml Can,Beverages,76,112,15.2,142,100,1,0,6400,486400,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S18,P0040,Colgate Total 175g,Personal Care,25,193,2.8,174,30,1,0,19000,475000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S15,P0043,P/S Charcoal Toothpaste 180g,Personal Care,32,64,1.5,185,53,1,0,14500,464000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S01,P0061,Neptune Cooking Oil 1L,Household & Grocery,21,65,1.6,77,63,1,0,22000,462000,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S03,P0058,Uncle Ben's Rice 2kg,Household & Grocery,11,28,1.4,140,75,1,0,42000,462000,0.0,Phan Xich Long,Central,Phu Nhuan,,Critical Low
+2026-04-01,S15,P0014,Hà Nội Beer 330ml,Beverages,63,38,2.4,106,91,1,0,7000,441000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S01,P0007,Mirinda Orange 1.5L,Beverages,43,8,3.3,70,57,1,0,10000,430000,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S11,P0005,7UP 330ml Can,Beverages,67,91,2.8,142,100,1,0,6400,428800,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S05,P0018,Nestlé Milo 110g Can,Beverages,45,10,6.4,177,47,1,0,9500,427500,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S16,P0056,Hảo Hảo Instant Noodle x5,Household & Grocery,50,64,2.2,171,51,1,0,8500,425000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S12,P0042,Oral-B Toothbrush Soft,Personal Care,30,26,2.3,190,80,1,0,14000,420000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S19,P0072,Cá Phi Lê Đông Lạnh 500g,Fresh & Chilled,7,78,1.0,158,56,1,0,60000,420000,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S13,P0013,Yakult 65ml x5,Beverages,23,126,1.0,147,79,1,0,18000,414000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S11,P0055,Nestlé Magi Noodles x5,Household & Grocery,42,38,1.6,83,89,1,0,9500,399000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S09,P0014,Hà Nội Beer 330ml,Beverages,53,180,2.5,106,91,1,0,7000,371000,0.0,Thu Duc City,East,Thu Duc,,Critical Low
+2026-04-01,S02,P0021,Pringles Sour Cream 165g,Snacks & Confectionery,10,22,1.2,159,94,1,0,35000,350000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S17,P0047,Comfort Fabric Softener 1.8L,Personal Care,9,187,0.8,113,35,1,0,38000,342000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S08,P0010,Nước Tăng Lực Number 1 330ml,Beverages,64,149,3.2,140,67,1,0,5200,332800,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S10,P0019,Ovaltine 160g Can,Beverages,38,172,4.8,86,78,1,0,8500,323000,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S04,P0005,7UP 330ml Can,Beverages,50,160,1.9,142,100,1,0,6400,320000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S02,P0049,Sunlight Dishwash 750ml,Personal Care,16,37,0.7,191,95,1,0,19000,304000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S16,P0005,7UP 330ml Can,Beverages,46,150,1.5,142,100,1,0,6400,294400,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S02,P0062,Masan Sugar 1kg,Household & Grocery,32,126,4.0,98,44,1,0,9000,288000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S02,P0040,Colgate Total 175g,Personal Care,15,23,1.1,174,30,1,0,19000,285000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S18,P0010,Nước Tăng Lực Number 1 330ml,Beverages,54,52,6.0,140,67,1,0,5200,280800,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S16,P0019,Ovaltine 160g Can,Beverages,33,57,1.6,86,78,1,0,8500,280500,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S14,P0069,Trứng Gà Sạch Ba Huân 10pcs,Fresh & Chilled,10,105,0.4,152,47,1,0,28000,280000,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S01,P0050,Vim Cleaning Spray 500ml,Personal Care,15,164,1.5,106,95,1,0,18000,270000,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S16,P0039,Sunsilk Shampoo 450ml,Personal Care,7,34,0.4,195,50,1,0,38000,266000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S16,P0012,Vinamilk Sữa Tươi 900ml,Beverages,13,26,0.5,112,88,1,0,20000,260000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S11,P0033,Pocky Chocolate 47g,Snacks & Confectionery,22,16,1.5,77,84,1,0,11500,253000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S15,P0002,Aqua Mineral Water 1.5L,Beverages,36,6,5.1,138,65,1,0,7000,252000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S07,P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,45,69,6.4,118,88,1,0,5500,247500,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S17,P0019,Ovaltine 160g Can,Beverages,27,32,1.0,86,78,1,0,8500,229500,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S05,P0025,Oishi Pillows Chocolate 150g,Snacks & Confectionery,23,17,1.0,90,100,1,0,9500,218500,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S02,P0044,Nivea Men Face Wash 100ml,Personal Care,7,27,0.8,188,47,1,0,30000,210000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S10,P0041,Close Up Toothpaste 230g,Personal Care,13,39,0.9,82,88,1,0,16000,208000,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S20,P0033,Pocky Chocolate 47g,Snacks & Confectionery,18,195,0.8,77,84,1,0,11500,207000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S04,P0030,KitKat 4-finger 41.5g,Snacks & Confectionery,21,155,1.8,125,34,1,0,9800,205800,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S15,P0037,Head & Shoulders 315ml,Personal Care,5,47,0.2,78,22,1,0,40000,200000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S20,P0053,Chin-su Fish Sauce 500ml,Household & Grocery,14,61,2.0,181,29,1,0,14000,196000,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S02,P0036,Dove Body Wash 500ml,Personal Care,4,151,0.4,132,96,1,0,48000,192000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S05,P0055,Nestlé Magi Noodles x5,Household & Grocery,20,91,1.1,83,89,1,0,9500,190000,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S08,P0024,Cosy Marie 200g,Snacks & Confectionery,19,120,0.9,78,26,1,0,10000,190000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S20,P0026,AFC Biscuit 100g,Snacks & Confectionery,32,59,1.2,66,96,1,0,5800,185600,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S06,P0038,Pantene Shampoo 480ml,Personal Care,4,137,0.3,111,59,1,0,45000,180000,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S03,P0048,Omo Matic Detergent 3kg,Personal Care,2,42,0.3,136,28,1,0,85000,170000,0.0,Phan Xich Long,Central,Phu Nhuan,,Critical Low
+2026-04-01,S08,P0074,Rau Muống Hữu Cơ 300g,Fresh & Chilled,17,90,0.7,64,47,1,0,10000,170000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S16,P0024,Cosy Marie 200g,Snacks & Confectionery,17,137,2.8,78,26,1,0,10000,170000,0.0,Long An Express,West,Long An,,Critical Low
+2026-04-01,S18,P0050,Vim Cleaning Spray 500ml,Personal Care,9,11,0.4,106,95,1,0,18000,162000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S12,P0033,Pocky Chocolate 47g,Snacks & Confectionery,14,186,0.6,77,84,1,0,11500,161000,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S05,P0071,Ba Chỉ Heo Fresh 500g,Fresh & Chilled,2,107,0.1,117,69,1,0,72000,144000,0.0,Aeon Tan Phu,West,Tan Phu,,Critical Low
+2026-04-01,S01,P0069,Trứng Gà Sạch Ba Huân 10pcs,Fresh & Chilled,5,47,0.5,152,47,1,0,28000,140000,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S07,P0026,AFC Biscuit 100g,Snacks & Confectionery,24,152,1.7,66,96,1,0,5800,139200,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S12,P0004,Pepsi 330ml Can,Beverages,21,72,1.2,70,68,1,0,6400,134400,0.0,Tan Binh Airport Rd,West,Tan Binh,,Critical Low
+2026-04-01,S01,P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,24,192,1.0,118,88,1,0,5500,132000,0.0,Nguyen Hue Flagship,Central,District 1,,Critical Low
+2026-04-01,S10,P0024,Cosy Marie 200g,Snacks & Confectionery,13,97,2.6,78,26,1,0,10000,130000,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S02,P0076,Bơ 034 1kg,Fresh & Chilled,3,40,0.1,172,94,1,0,42000,126000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S10,P0017,Sabeco 333 330ml Can,Beverages,17,166,0.7,104,28,1,0,7200,122400,0.0,Vincom Thu Duc,East,Thu Duc,,Critical Low
+2026-04-01,S20,P0063,Vĩnh Hảo Salt 1kg,Household & Grocery,28,58,1.9,158,37,1,0,4200,117600,0.0,Can Gio Coastal,South,Can Gio,,Critical Low
+2026-04-01,S08,P0018,Nestlé Milo 110g Can,Beverages,12,125,0.7,177,47,1,0,9500,114000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S08,P0040,Colgate Total 175g,Personal Care,6,198,0.3,174,30,1,0,19000,114000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S09,P0015,Tiger Beer 330ml Can,Beverages,10,19,0.7,108,27,1,0,11000,110000,0.0,Thu Duc City,East,Thu Duc,,Critical Low
+2026-04-01,S08,P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,18,186,2.2,118,88,1,0,5500,99000,0.0,Binh Thanh Market,North,Binh Thanh,,Critical Low
+2026-04-01,S07,P0028,Chupa Chups Lollipop x6,Snacks & Confectionery,8,177,1.6,52,90,1,0,12000,96000,0.0,Emart Go Vap,North,Go Vap,,Critical Low
+2026-04-01,S13,P0040,Colgate Total 175g,Personal Care,5,74,0.3,174,30,1,0,19000,95000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S19,P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,17,107,0.9,118,88,1,0,5500,93500,0.0,District 8 Bridge,South,District 8,,Critical Low
+2026-04-01,S11,P0001,Aqua Mineral Water 500ml,Beverages,20,5,1.2,147,31,1,0,4500,90000,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S13,P0058,Uncle Ben's Rice 2kg,Household & Grocery,2,75,0.1,140,75,1,0,42000,84000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S02,P0002,Aqua Mineral Water 1.5L,Beverages,11,91,0.9,138,65,1,0,7000,77000,0.0,Le Van Sy,Central,District 3,,Critical Low
+2026-04-01,S17,P0064,Vinacafé 3-in-1 20pk,Household & Grocery,4,168,0.3,168,55,1,0,18500,74000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S04,P0031,Snickers 52g,Snacks & Confectionery,5,194,0.2,166,40,1,0,12000,60000,0.0,Vincom Dong Khoi,Central,District 1,,Critical Low
+2026-04-01,S06,P0035,Lifebuoy Hand Wash 250ml,Personal Care,3,47,0.2,91,67,1,0,20000,60000,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S13,P0044,Nivea Men Face Wash 100ml,Personal Care,2,170,0.1,188,47,1,0,30000,60000,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S15,P0001,Aqua Mineral Water 500ml,Beverages,12,121,0.5,147,31,1,0,4500,54000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S15,P0068,Phô Mai Con Bò Cười 8pcs,Fresh & Chilled,2,144,0.1,174,72,1,0,22000,44000,0.0,Binh Chanh Hub,South,Binh Chanh,,Critical Low
+2026-04-01,S09,P0063,Vĩnh Hảo Salt 1kg,Household & Grocery,10,6,1.2,158,37,1,0,4200,42000,0.0,Thu Duc City,East,Thu Duc,,Critical Low
+2026-04-01,S17,P0001,Aqua Mineral Water 500ml,Beverages,8,5,0.3,147,31,1,0,4500,36000,0.0,Cu Chi Industrial,North,Cu Chi,,Critical Low
+2026-04-01,S06,P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,5,33,0.7,118,88,1,0,5500,27500,0.0,Nguyen Thi Minh Khai,Central,District 3,,Critical Low
+2026-04-01,S18,P0056,Hảo Hảo Instant Noodle x5,Household & Grocery,2,184,0.1,171,51,1,0,8500,17000,0.0,Hoc Mon Market,North,Hoc Mon,,Critical Low
+2026-04-01,S13,P0063,Vĩnh Hảo Salt 1kg,Household & Grocery,4,123,0.1,158,37,1,0,4200,16800,0.0,District 7 SC Vivo,South,District 7,,Critical Low
+2026-04-01,S11,P0017,Sabeco 333 330ml Can,Beverages,2,123,0.1,104,28,1,0,7200,14400,0.0,Binh Duong New City,North,Binh Duong,,Critical Low
+2026-04-01,S14,P0005,7UP 330ml Can,Beverages,2,135,0.1,142,100,1,0,6400,12800,0.0,Nha Be Township,South,Nha Be,,Critical Low
+2026-04-01,S09,P0020,Lays Original 57g,Snacks & Confectionery,1,71,0.1,113,37,1,0,9000,9000,0.0,Thu Duc City,East,Thu Duc,,Critical Low
+2026-04-01,S06,P0055,Nestlé Magi Noodles x5,Household & Grocery,0,168,0.0,83,89,1,1,9500,0,0.0,Nguyen Thi Minh Khai,Central,District 3,,Out of Stock
+2026-04-01,S12,P0029,Mentos Mint Roll 37.5g,Snacks & Confectionery,0,142,0.0,118,88,1,1,5500,0,0.0,Tan Binh Airport Rd,West,Tan Binh,,Out of Stock
+2026-04-01,S13,P0027,Kẹo Dừa Bến Tre 200g,Snacks & Confectionery,0,56,0.0,169,68,1,1,20000,0,0.0,District 7 SC Vivo,South,District 7,,Out of Stock
+2026-04-01,S14,P0040,Colgate Total 175g,Personal Care,0,93,0.0,174,30,1,1,19000,0,0.0,Nha Be Township,South,Nha Be,,Out of Stock

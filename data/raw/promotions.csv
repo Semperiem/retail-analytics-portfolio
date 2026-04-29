@@ -1,0 +1,21 @@
+promo_id,promo_name,discount_rate,start_date,end_date,applicable_category,is_active
+PR001,Tet 2024 Mega Sale,0.15,2024-01-28,2024-02-14,all,1
+PR002,Valentine Sweets,0.10,2024-02-10,2024-02-14,Snacks & Confectionery,1
+PR003,Summer Hydration,0.12,2024-05-01,2024-05-31,Beverages,1
+PR004,Mid-Year Clearance,0.20,2024-06-15,2024-06-30,all,1
+PR005,Back-to-School,0.08,2024-08-01,2024-08-31,Personal Care,1
+PR006,National Day Bundle,0.15,2024-09-01,2024-09-04,all,1
+PR007,Q4 Gold Member Bonus,0.10,2024-10-01,2024-12-31,all,1
+PR008,Black Friday Flash,0.25,2024-11-29,2024-11-30,all,1
+PR009,12-12 Super Sale,0.18,2024-12-12,2024-12-12,all,1
+PR010,Christmas & New Year,0.15,2024-12-24,2025-01-01,all,1
+PR011,Tet 2025 Grand Sale,0.18,2025-01-20,2025-02-08,all,1
+PR012,Women's Day Skincare,0.15,2025-03-06,2025-03-08,Personal Care,1
+PR013,Summer Refresh 2025,0.12,2025-05-01,2025-05-31,Beverages,1
+PR014,Mid-Year 2025,0.20,2025-06-15,2025-06-30,all,1
+PR015,Flash Deal Sep 2025,0.10,2025-09-01,2025-09-07,all,1
+PR016,Q4 2025 Gold Rewards,0.10,2025-10-01,2025-12-31,all,1
+PR017,11-11 Singles Day,0.22,2025-11-11,2025-11-11,all,1
+PR018,Black Friday 2025,0.25,2025-11-28,2025-11-29,all,1
+PR019,12-12 Mega 2025,0.20,2025-12-12,2025-12-12,all,1
+PR020,Xmas Year-End 2025,0.15,2025-12-24,2025-12-31,all,1
